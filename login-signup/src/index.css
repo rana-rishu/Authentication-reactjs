@@ -1,0 +1,12 @@
+
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(#646cff,#535bf2);
+}
+
+code{
+  font-family:'Courier New', Courier, monospace;
+  font-size: medium;
+}
